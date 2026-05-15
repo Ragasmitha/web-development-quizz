@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background: #18181b;
+}
+.app{
+    background: #fff;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+}
+.app h1{
+    font-weight: 600;
+    font-size: 25px;
+    color: #d4af37;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+.quiz{
+    padding: 20px 0;
+}
+.quiz h2{
+    font-size: 18px;
+    color: #001e4d;
+    font-weight: 600;
+}
+.option{
+    background: #fff;
+    color: #222;
+    font-weight: 500;
+    width: 100%;
+    border: 1px solid #222;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.option:hover:not([disabled]){
+    background: #222;
+    color: #fff;
+}
+.option:disabled{
+    cursor: no-drop;
+}
+#next-btn{
+    background: #27272a;
+    color: #fff;
+    font-weight: 500;
+    border: 0;
+    padding: 10px;
+    width: 150px;
+    margin: 20px auto 0;
+    cursor: pointer;
+    display: none;
+    border-radius: 4px;
+}
+.correct{
+    background: #9aeabc;
+}
+.incorrect{
+    background: #ff9393;
+}
+.hide{
+    display: none;
+}
+
+#start-screen{
+    text-align: center;
+}
+
+#start-screen p{
+    margin: 15px 0 25px;
+    color: #555;
+}
+
+#start-btn{
+    background: #27272a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.quiz-header{
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+#progress{
+    color: #666;
+    font-size: 14px;
+}
+
+.app{
+    animation: fadeIn 0.4s ease;
+}
+#next-btn:hover,
+#start-btn:hover{
+    background: #3f3f46;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px){
+
+    .app{
+        width: 95%;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    .app h1{
+        font-size: 22px;
+    }
+
+    .quiz h2{
+        font-size: 16px;
+    }
+
+    .option{
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    #next-btn{
+        width: 100%;
+    }
+}
